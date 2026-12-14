@@ -1,0 +1,14 @@
+#. Version: 1.0,,,,,,,
+#. Design: Design,,,,,,,
+#. Unit: micron,,,,,,,
+#. Reference: ORIG,,,,,,,
+#. Rotate: CW,,,,,,,
+"#. Columns: [Device, Substrate, Device_Template, X, Y, Flip, Mirror, Rotate]",,,,,,,
+Device,Substrate,Device_Template,X,Y,Flip,Mirror,Rotate
+"INTERPOSER","INTERPOSER","INTERPOSER","0","0","false","false","0"
+"CPU","CPU","CPU","650","1600","false","false","0"
+"NPU","NPU","NPU","1800","1600","false","false","0"
+"IO","IO","IO","1800","500","false","false","0"
+"MEMORY","MEMORY","MEMORY","650","550","false","false","0"
+"CG","CG","CG","2750","850","false","false","0"
+"PM","PM","PM","2750","1650","false","false","0"

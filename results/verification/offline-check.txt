@@ -1,0 +1,21 @@
+PASS: Six die definitions
+PASS: Net endpoint counts agree with reference table
+PASS: 53 unique connected die terminals
+PASS: CPU: terminal count
+PASS: CPU: pin classification
+PASS: NPU: terminal count
+PASS: NPU: pin classification
+PASS: IO: terminal count
+PASS: IO: pin classification
+PASS: MEMORY: terminal count
+PASS: MEMORY: pin classification
+PASS: CG: terminal count
+PASS: CG: pin classification
+PASS: PM: terminal count
+PASS: PM: pin classification
+PASS: Nominal rectangular clearances: edge 150 um, die-to-die 150 um
+PASS: Final thermal input power = 0.36 W
+PASS: Archived thermal result: 61.8944 C < 70 C
+PASS: Archived connectivity report states no problems or warnings
+PASS: Archived DRC report states no violations
+Offline archive checks completed; no EDA analysis was rerun.

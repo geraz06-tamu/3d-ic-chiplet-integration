@@ -1,0 +1,7 @@
+Die,Width_um,Height_um,Center_X_um,Center_Y_um,Total_physical_pins,Connected_pins,Signal_pins,Power_pins,Ground_pins,NC_pins,Thermal_power_W
+CPU,1000,1000,650,1600,16,11,9,1,1,5,0.1
+NPU,1000,1000,1800,1600,8,7,5,1,1,1,0.15
+IO,700,700,1800,500,12,9,7,1,1,3,0.03
+MEMORY,800,800,650,550,8,7,5,1,1,1,0.04
+CG,500,500,2750,850,12,9,7,1,1,3,0.01
+PM,600,600,2750,1650,16,10,3,6,1,6,0.03
